@@ -4,9 +4,10 @@ main:
     authors: Mohammad Parsa Toopchinezhad, Jashanjot Singh Sidhu, Abdelhak Bentaleb
     conference_short: SIGMETRICS
     conference: ACM International Conference on Measurement and Modeling of Computer Systems <strong>(SIGMETRICS)</strong>, 2027.
+    pdf: https://dl.acm.org/doi/10.1145/3857380
     code: https://github.com/Procedurally-Generated-Human/Cross-Layer-Video-Streaming-Data-Generator
     image: ./assets/img/cross-layer.png
-    notes: Accepted
+    notes: Published
 
   - title: "CADENCE: A Multi-Agent CDN Steering and Experimentation Platform for Dash.js"
     authors: Jashanjot Singh Sidhu, Mohammad Parsa Toopchinezhad, Abdelhak Bentaleb
